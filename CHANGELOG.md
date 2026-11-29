@@ -2,6 +2,14 @@
 # Changelog
 
 
+## [4.0.1] - 2026-11-29
+
+### Fixed
+
+- Add `: void` to `ControllerTrait::default_event()` for compatibility with newer parent controller signatures
+- Remove the redundant untyped `Event::$id` property so it inherits the typed `Entity::$id`
+
+
 ## [4.0.0] - 2025-05-28
 
 ### Changed

@@ -13,7 +13,6 @@ class Event extends Entity
 {
     const TABLE = 'event';
 
-    public $id;
     public $user_id;
     public $start_time;
     public $end_time;

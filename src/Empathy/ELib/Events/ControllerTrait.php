@@ -29,7 +29,7 @@ trait ControllerTrait
         }
     }
 
-    public function default_event()
+    public function default_event(): void
     {
         $this->monthView();
     }
