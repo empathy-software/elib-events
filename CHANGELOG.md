@@ -2,6 +2,13 @@
 # Changelog
 
 
+## [4.0.2] - 2026-12-18
+
+### Changed
+
+- Docs: prefer bdcli quickstart and on-site `/docs/...` links
+
+
 ## [4.0.1] - 2026-11-29
 
 ### Fixed
